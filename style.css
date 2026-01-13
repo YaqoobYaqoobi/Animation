@@ -48,3 +48,23 @@
         width: 25px;
     }
 }
+.timer{
+    width: 30px;
+    height: 30px;
+    border: 10px solid gray;
+    border-bottom: red dotted 10px;
+    position: absolute;
+    top: 40%;
+    right: 50%;
+    border-radius: 50%;
+    animation:timering infinite 5s;
+}
+@keyframes timering{
+    from{
+        transform:rotate(0deg);
+    }to{
+        transform: rotate(360deg);
+        border: solid;
+    }
+
+}
