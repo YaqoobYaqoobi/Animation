@@ -1,0 +1,50 @@
+.ani {
+  height: 95vh;
+  width: 1000px;
+  margin: auto auto;
+  background-image: url(image.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+
+}
+.gif_{
+    background: none;
+    position: absolute;
+    width: 250px;
+    right: 600px;
+    top: 70%;
+    animation: car 10s ease-in-out  alternate;
+}
+
+@keyframes car{
+    from{
+        transform: translateY(100px);
+    }to{
+        transform:  translateY(-110px);
+        right: 500px;
+        width: 25px;
+    }
+}
+
+.New_car{
+    background: none;
+    position: absolute;
+    width: 500px;
+    right: 250px;
+    top: 70%;
+    animation: car_0 5s ease-in-out  alternate;
+}
+@keyframes car_0 {
+    from{
+        transform: translateY(300px);
+    }to{
+        
+    }
+    to{
+        transform:  translateY(-110px);
+        right: 480px;
+        width: 25px;
+    }
+}
